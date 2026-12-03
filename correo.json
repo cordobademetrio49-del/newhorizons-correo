@@ -2,6 +2,16 @@
   "version": "1.0.0",
   "correos": [
     {
+      "id": "actualizacion-1.0.1",
+      "titulo": "NUEVA ACTUALIZACIÓN 1.0.1",
+      "texto": "Piloto: ya está disponible la versión 1.0.1 de New Horizons en Google Play. Incluye sonidos nuevos de batalla: impactos, explosiones, pasos de los robots y el supercañón. Actualiza para escucharlos. Gracias por seguir volando con nosotros.",
+      "de": "EQUIPO NEW HORIZONS",
+      "para": "todos",
+      "desde": "2026-12-02",
+      "hasta": "2026-12-31",
+      "premios": []
+    },
+    {
       "id": "lanzamiento-1.0.0",
       "titulo": "¡NEW HORIZONS 1.0 YA ES OFICIAL!",
       "texto": "Piloto: New Horizons sale oficialmente en Google Play. Llegan la cabina realista en primera persona, el resumen de combate renovado, títulos en tu perfil, grabación de partidas con cámara libre y mucho más. Gracias por estar desde el principio. Aquí tienes un regalo de lanzamiento. ¡Nos vemos en el campo de batalla!",
