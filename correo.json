@@ -9,7 +9,16 @@
       "para": "todos",
       "desde": "2026-12-02",
       "hasta": "2026-12-31",
-      "premios": []
+      "premios": [
+        {
+          "tipo": "robot:NH-TR03",
+          "cantidad": 1
+        },
+        {
+          "tipo": "robot:NH-MS04",
+          "cantidad": 1
+        }
+      ]
     },
     {
       "id": "lanzamiento-1.0.0",
