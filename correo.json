@@ -8,14 +8,30 @@
       "de": "EQUIPO NEW HORIZONS",
       "para": "todos",
       "desde": "2026-12-02",
-      "hasta": "2026-12-31",
+      "hasta": "2026-12-25",
       "premios": [
         {
-          "tipo": "robot:NH-TR03",
+          "tipo": "robot:NH-TR03:25",
           "cantidad": 1
         },
         {
-          "tipo": "robot:NH-MS04",
+          "tipo": "robot:NH-MS04:25",
+          "cantidad": 1
+        },
+        {
+          "tipo": "arma:MINIGUN:25",
+          "cantidad": 1
+        },
+        {
+          "tipo": "arma:MINIGUN:25",
+          "cantidad": 1
+        },
+        {
+          "tipo": "arma:MINIGUN:25",
+          "cantidad": 1
+        },
+        {
+          "tipo": "arma:MINIGUN:25",
           "cantidad": 1
         }
       ]
