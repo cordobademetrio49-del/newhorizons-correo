@@ -33,6 +33,14 @@
         {
           "tipo": "arma:MINIGUN:25",
           "cantidad": 1
+        },
+        {
+          "tipo": "robot:NH-DM01:25",
+          "cantidad": 1
+        },
+        {
+          "tipo": "robot:NH-VR02:25",
+          "cantidad": 1
         }
       ]
     },
